@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-213828-96C0-RegularityOfTernaryPanmagicCosetAlgebras",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every prime $p>5$ and every $a\\in\\mathbb{Z}_p$ with $a^2=-1$, does there exist an invertible real matrix $Q$ that commutes with both $P_\\phi$ and $P_\\kappa$ and for which the real span of the permutation matrices of $\\pi_aD_p$ is exactly the space of $Q$-regular matrices? In other words, must there be such a $Q$ for which every $A\\in M_p(\\mathbb{R})$ satisfies the following equivalence?\n$$\nA\\in\\operatorname{span}_{\\mathbb{R}}\\{P_\\sigma:\\sigma\\in\\pi_aD_p\\}\n\\quad\\Longleftrightarrow\\quad\n\\exists c\\in\\mathbb{R},\\ AQ+QA=cE\n$$",
+          "title": "Regularity of ternary panmagic coset algebras",
+          "value": "Asks whether a linear matrix equation using an invertible matrix that commutes with the flip and shift characterizes the entire permutation span of each strictly ternary panmagic dihedral coset in higher prime orders."
+        },
+        "zh": {
+          "statement": "对每个素数 $p>5$ 及每个满足 $a^2=-1$ 的 $a\\in\\mathbb{Z}_p$，是否存在与 $P_\\phi$ 和 $P_\\kappa$ 都交换的可逆实矩阵 $Q$，使得 $\\pi_aD_p$ 的置换矩阵的实线性张成恰好是全体 $Q$-正则矩阵组成的空间？也就是说，是否总能选取这样的 $Q$，使每个 $A\\in M_p(\\mathbb{R})$ 都满足下式？\n$$\nA\\in\\operatorname{span}_{\\mathbb{R}}\\{P_\\sigma:\\sigma\\in\\pi_aD_p\\}\n\\quad\\Longleftrightarrow\\quad\n\\exists c\\in\\mathbb{R},\\ AQ+QA=cE\n$$",
+          "title": "三元泛幻陪集代数的正则性",
+          "value": "询问对更高素数阶的每个严格三元泛幻二面体陪集，能否用一个与翻转和循环移位都交换的可逆矩阵所给出的线性矩阵方程，刻画该陪集置换矩阵的整个张成空间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sergiy Koshkin",
+          "Jaeho Lee"
+        ],
+        "locator": "Section Eight, page sixteen, the question immediately after the five by five example of Thompson's algebra",
+        "path": "README.md",
+        "prior_credit": "Koshkin and Lee pose the question. The five by five algebra is due to Anthony Thompson. The description of regular magic square matrices draws on work by Ronald Nordgren.",
+        "revision": "276b37a86e9e9a3321e06a9588ea9d3cf9dcdbdd",
+        "sha256": "2b52a44f0dd80ba6a8e951bd00f9d9d526b5e232ca0f2d41afb7b19a9976d7db"
+      },
+      "state": "preparing",
+      "target_digest": "cdd5f1b5399ee27489ae44ea6e988b89ceffae7b79339497b2bf333b6a9c3063"
+    }
+  }
 }
