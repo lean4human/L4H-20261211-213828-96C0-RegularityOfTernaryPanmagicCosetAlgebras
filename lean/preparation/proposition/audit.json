@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The minimum prime in Corollary Three is five and its two slopes give the Thompson coset. The question explicitly asks for the remaining cases.",
+      "clause": "prime-order-and-slope",
+      "conclusion": "Each admissible slope is a unit different from either sign of one. Its square has order two, so this parameter picks out the strictly ternary case.",
+      "definitions": "Residues modulo the prime form a field mathematically. The order of the square of a panmagic slope gives its strict arity minus one by Theorem Five.",
+      "dependencies": "The local nonzero modulus instance follows from primality. The scope identification uses the paper’s Theorem Five and Corollary Three.",
+      "hypotheses": "Primality, the strict lower bound and the condition on the square of the slope all precede the existential matrix witness.",
+      "nonvacuity": "Thirteen is prime and five squared is congruent to negative one modulo thirteen, giving a higher order instance.",
+      "quantifiers": "The outer quantifier ranges over every natural prime above five, followed by every residue whose square equals negative one.",
+      "scope_and_credit": "Koshkin and Lee ask about the other ternary groups from their Corollary Three on page sixteen of the first preprint version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Residue arithmetic implements wraparound at the last index. The column convention gives the paper’s action on the standard basis.",
+      "clause": "matrix-and-dihedral-conventions",
+      "conclusion": "The two specialized permutation matrices are exactly the flip and shift matrices used in both commutation equations.",
+      "definitions": "The column indexed by an input has its sole one in the row of the image. The flip sends an index to one minus it and the shift adds one.",
+      "dependencies": "The paper gives the action on basis vectors on page three and names the generated dihedral group in Definition Three on page four.",
+      "hypotheses": "The residue modulus comes from the prime already fixed by the outer clause, and matrix entries are real.",
+      "nonvacuity": "The shift and flip are permutations of a nonempty finite index set, and each column has a specified image.",
+      "quantifiers": "Each permutation matrix is defined on every row and every column of the residue index set.",
+      "scope_and_credit": "The flip, shift, permutation matrix and dihedral group conventions come from Sections Two and Three of the original paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Changing to the opposite square root exchanges the two branches and leaves the generating set the same. Multiple parameters can thus describe the same coset.",
+      "clause": "coset-generators",
+      "conclusion": "The two affine formulas list all permutation matrices in the specified left coset. They provide exactly the real span’s generators.",
+      "definitions": "A dihedral permutation is a shift or a shift followed by a flip in the paper’s normal form. Composing on the left with multiplication by the slope yields its two affine slope families.",
+      "dependencies": "Definition Three supplies the dihedral normal form. Theorem Five and the slope paragraph on page eleven identify the coset and its two slopes.",
+      "hypotheses": "The original slope is a unit because its square is negative one. Multiplication by it therefore takes the dihedral intercepts onto all residues.",
+      "nonvacuity": "Taking translation zero gives the pure multiplication permutation, so the set of generators is nonempty for every eligible slope.",
+      "quantifiers": "For each fixed prime and eligible slope the generating set allows any residue as the translation parameter in either slope branch.",
+      "scope_and_credit": "The generating family is a single strictly ternary affine panmagic coset from Koshkin and Lee’s classification.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singular matrix cannot satisfy the two-sided inverse equations. The five by five witness motivates the question for larger primes.",
+      "clause": "invertible-commuting-matrix",
+      "conclusion": "The conjuncts state precisely that the regularity parameter is invertible and commutes with the two prescribed permutation matrices.",
+      "definitions": "The first matrix is the regularity parameter and the second is its two-sided inverse. Multiplication and the identity are square-matrix operations.",
+      "dependencies": "The paper’s page sixteen regularity paragraph provides invertibility and both commutation requirements.",
+      "hypotheses": "The witness must satisfy both inverse equations and commute with the two matrices for the flip and the cyclic shift.",
+      "nonvacuity": "The identity matrix satisfies the invertibility and commutation constraints alone. It remains necessary to satisfy the span equivalence.",
+      "quantifiers": "An existential pair of real matrices is chosen after the prime and slope and before the universally quantified test matrix.",
+      "scope_and_credit": "The five by five formula belongs to the Thompson example, and the existential assertion for other cosets is posed by Koshkin and Lee.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero matrix is in both spaces with scalar zero. The equivalence also applies to every other real matrix, including matrices outside the span.",
+      "clause": "regularity-equivalence",
+      "conclusion": "The biconditional gives both inclusions, so the whole real permutation span equals the entire space of regular matrices for the chosen witness.",
+      "definitions": "The left side is membership in the real submodule generated by the coset permutation matrices. The right side is the sum of the two matrix products equal to a scalar multiple of the all-ones matrix.",
+      "dependencies": "Page sixteen defines regularity by the all-ones matrix equation. Mathlib supplies ordinary matrix multiplication, scalar action and real submodule span.",
+      "hypotheses": "The order, slope and invertible commuting witness are fixed before this equivalence. All matrices and scalars used in it are real.",
+      "nonvacuity": "An eligible higher order and slope exist, and their coset contains permutation matrices of that order. Equality requires the regularity condition on these and the reverse inclusion on all matrices.",
+      "quantifiers": "Every real matrix of the fixed order is tested with the same witness. The real scalar is existential within the test for each matrix.",
+      "scope_and_credit": "This is the forward question after the Thompson example. The recovery of a ternary group from a regularity matrix is the next independent question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bb8a8ff068f3aef42b86eb921a80e0c5d10b4754eb0c798f48e201dd41ed09b0",
+  "repository": "lean4human/L4H-20261211-213828-96C0-RegularityOfTernaryPanmagicCosetAlgebras",
+  "reviewer_operation": "site-review-qXIQRA901tGAkWtR4Bt-mTWgVD5Du73sWS0AWU-N8fg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original paragraph defines the regularity parameter as an invertible matrix commuting with the flip and cyclic shift and defines regularity by the sum of both matrix products being a scalar multiple of the all-ones matrix. After giving the Thompson coset in order five it asks for such a description for each other ternary group from Corollary Three. The frozen statement includes exactly those higher prime order cosets by Theorem Five, preserves the full real space equality as two implications, and places the witness before the universal test on matrices. Definitions One to Three and the two slope description account for all the specified generators.",
+  "source_digest": "2b52a44f0dd80ba6a8e951bd00f9d9d526b5e232ca0f2d41afb7b19a9976d7db",
+  "target_id": "proposition"
+}
