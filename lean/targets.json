@@ -24,6 +24,30 @@
           "value": "询问对更高素数阶的每个严格三元泛幻二面体陪集，能否用一个与翻转和循环移位都交换的可逆矩阵所给出的线性矩阵方程，刻画该陪集置换矩阵的整个张成空间。"
         }
       },
+      "review": {
+        "boundary_cases": "Order five is the preceding Thompson example. Primes without a square root of negative one contribute no coset, and opposite square roots parameterize the same coset.",
+        "correspondence": {
+          "conclusion": "For each eligible coset there is a single such witness for which membership in the real span and satisfaction of the regularity equation are equivalent for every real matrix.",
+          "correspondence": "Theorem Five turns strict ternary arity into order two for the squared slope. In the field of residues at these primes this is equivalent to the squared slope being negative one. The two-sided inverse, both commutations and the pointwise equivalence then give the full linear description asked for.",
+          "definitions": "Use the residue indexing, flip, cyclic shift and column convention of Sections Two and Three. Represent a dihedral coset by its two opposite affine slopes and all translations.",
+          "hypotheses": "The order is prime and above five, the square of the slope is negative one, and the witness is a real invertible matrix commuting with flip and cyclic shift.",
+          "reviewer": "site-review-qXIQRA901tGAkWtR4Bt-mTWgVD5Du73sWS0AWU-N8fg",
+          "scope": "The forward regularity question covers every other strictly ternary affine panmagic coset in Corollary Three. The adjacent converse, recovery question and general arity questions have their own source sentences.",
+          "source_statement": "Section Eight, page sixteen, asks whether such a regularity matrix exists for the other ternary groups from Corollary Three after giving the Thompson example."
+        },
+        "dependencies": "The source definitions, Theorem Five and Corollary Three identify the objects in the frozen statement. The target imports Mathlib and uses its matrix, residue and real span operations.",
+        "domains": "The order ranges over natural primes greater than five and the slope ranges over residues modulo that prime. All square matrices have real entries and residue row and column indices.",
+        "evidence": {
+          "audit_sha256": "dc4d813752af061b6f113d3752b575217cacee54d86d3284789fb65c994a3760",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bb8a8ff068f3aef42b86eb921a80e0c5d10b4754eb0c798f48e201dd41ed09b0"
+        },
+        "nonvacuity": "At prime order thirteen the residue five has square negative one. Translation zero gives one of the corresponding coset permutation matrices.",
+        "preparer": "site-publication-276b37a86e9e9a3321e06a9588ea9d3cf9dcdbdd",
+        "reviewer": "site-review-qXIQRA901tGAkWtR4Bt-mTWgVD5Du73sWS0AWU-N8fg",
+        "source_sha256": "2b52a44f0dd80ba6a8e951bd00f9d9d526b5e232ca0f2d41afb7b19a9976d7db",
+        "target_digest": "cdd5f1b5399ee27489ae44ea6e988b89ceffae7b79339497b2bf333b6a9c3063"
+      },
       "source": {
         "authors": [
           "Sergiy Koshkin",
@@ -35,7 +59,7 @@
         "revision": "276b37a86e9e9a3321e06a9588ea9d3cf9dcdbdd",
         "sha256": "2b52a44f0dd80ba6a8e951bd00f9d9d526b5e232ca0f2d41afb7b19a9976d7db"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "cdd5f1b5399ee27489ae44ea6e988b89ceffae7b79339497b2bf333b6a9c3063"
     }
   }
